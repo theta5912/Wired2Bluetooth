@@ -26,7 +26,7 @@ The keyboard power cut circuit and the power switch.
 | NPN transistor 2N3904 (TO-92) | 1 | [TO-92 transistor kit](https://www.aliexpress.com/item/1005007205386825.html) | Choose 2N3904 |
 | Resistor 100kΩ | 3 | | 2 for the cut circuit, 1 for the GPIO37 pull-up |
 | Resistor 10kΩ | 1 | | |
-| Toggle switch KCD11 | 1 | | Outer size about 14.8 × 10.0mm |
+| Rocker switch KCD11 | 1 | | Outer size about 14.8 × 10.0mm |
 | XH 2.5 connector (4-pin) | 1 pair | | Connects the cut circuit to the board |
 | M2 screws | 2 | | Trimmed to about 6.2mm overall (4.9mm shank) |
 | Foam double-sided tape | A little | | Holds the battery holder (1.2mm thick) and the cut circuit, attaches the rail plate to the keyboard |
