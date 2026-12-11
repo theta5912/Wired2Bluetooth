@@ -64,4 +64,4 @@
 
 - ファームウェアとツール: [GPL-3.0-or-later](LICENSE)
 - ケースのモデル、配線図、ドキュメント: [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt)
-- 同梱している外部の素材: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+- 同梱している外部の素材: [THIRD_PARTY_NOTICES.ja.md](THIRD_PARTY_NOTICES.ja.md)

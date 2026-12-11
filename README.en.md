@@ -64,4 +64,4 @@ Pin connections only:
 
 - Firmware and tools: [GPL-3.0-or-later](LICENSE)
 - Case models, wiring diagrams, documents: [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt)
-- Third-party material included: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+- Third-party material included: [THIRD_PARTY_NOTICES.en.md](THIRD_PARTY_NOTICES.en.md)
