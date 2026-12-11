@@ -21,7 +21,7 @@ Plugging in a keyboard, connecting and typing. Click the image to watch the full
 
 | | v1 | v2 |
 |---|---|---|
-| Status | Finished, in daily use | Working; case and some behavior still being tested |
+| Status | Finished, in daily use | Working, in daily use |
 | Power off | Sleep with a button | Power switch also cuts the keyboard's power (charges while off) |
 | Extra parts | None | Keyboard power cut circuit (AO3401 + 2N3904), switch, pull-up resistor |
 | Case | v1 mold (Velcro on the back of the keyboard) | One-piece body with a 45° wedge, slide rail on the back of the keyboard |

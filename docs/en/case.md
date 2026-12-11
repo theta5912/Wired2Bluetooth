@@ -23,7 +23,7 @@ To remove it, spread the outer wall and reverse the steps.
 
 ## v2 case (43.5mm version)
 
-The v2 case is still being tested. It can be assembled and used as described below, but the RST press tab on the lid has not been fully checked on a real print.
+The v2 case is in use. It can be assembled and used as described below, but the RST press tab on the lid has not been fully checked on a real print.
 
 | Part | File | Print orientation |
 |---|---|---|
