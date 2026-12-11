@@ -1,0 +1,9 @@
+# Wired2Bluetooth 파티션 (4MB). 기본 표에서 앱 영역을 1.25MB에서 1.5MB로 늘리고 SPIFFS를 줄였다.
+# nvs와 otadata 위치는 기본 표와 같아 페어링 정보와 공유기 정보가 남는다. 근거는 docs/Design.md
+# Name,   Type, SubType, Offset,  Size, Flags
+nvs,      data, nvs,     0x9000,  0x5000,
+otadata,  data, ota,     0xe000,  0x2000,
+app0,     app,  ota_0,   0x10000, 0x180000,
+app1,     app,  ota_1,   0x190000,0x180000,
+spiffs,   data, spiffs,  0x310000,0xE0000,
+coredump, data, coredump,0x3F0000,0x10000,

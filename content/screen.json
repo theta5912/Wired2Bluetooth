@@ -1,0 +1,98 @@
+{
+  "_설명": "TTGO 화면(240 × 135, 가로) 배치와 이미지 경로. tools/gen_json_headers.py가 src/generated_screen.h로 바꾼다. 좌표는 픽셀, 이미지는 SPIFFS 경로다",
+  "width": 240,
+  "status_bar": {
+    "height": 36,
+    "slot": {"clear_width": 30, "x": 30, "y": 18},
+    "bluetooth": {"x": 35, "y": 0, "connected": "/bt_con.jpg", "disconnected": "/bt_discon.jpg"},
+    "battery_text": {"clear_x": 80, "gap": 2},
+    "battery_icon": {
+      "width": 70,
+      "height": 36,
+      "images": ["/battery_01.jpg", "/battery_02.jpg", "/battery_03.jpg", "/battery_04.jpg", "/battery_05.jpg"],
+      "_levels": "남은 양(%)이 이 값 이상이면 다음 그림을 쓴다. 마지막 그림은 충전 중이면서 가장 높은 단계일 때 쓴다",
+      "levels": [20, 50, 80]
+    }
+  },
+  "modifier": {
+    "width": 53,
+    "height": 17,
+    "_icons": "bit는 HID 수정 키 비트(왼쪽 Ctrl, Shift, Alt, GUI, 오른쪽 Ctrl, Shift, Alt, GUI)",
+    "icons": [
+      {"bit": "0x01", "x": 0, "y": 50, "image": "/key_ctrl_red.jpg"},
+      {"bit": "0x02", "x": 0, "y": 70, "image": "/key_shift.jpg"},
+      {"bit": "0x04", "x": 0, "y": 90, "image": "/key_alt.jpg"},
+      {"bit": "0x08", "x": 0, "y": 110, "image": "/key_win.jpg"},
+      {"bit": "0x10", "x": 187, "y": 50, "image": "/key_r_ctrl.jpg"},
+      {"bit": "0x20", "x": 187, "y": 70, "image": "/key_r_shift.jpg"},
+      {"bit": "0x40", "x": 187, "y": 90, "image": "/key_r_alt.jpg"},
+      {"bit": "0x80", "x": 187, "y": 110, "image": "/key_r_win.jpg"}
+    ]
+  },
+  "key": {
+    "_char": "글자와 사용 코드는 가운데 맞춤 좌표다",
+    "char": {"x": 120, "y": 67},
+    "usage": {"x": 120, "y": 120},
+    "char_area": {"x": 60, "y": 35, "width": 110, "height": 80},
+    "_usage_area": "사용 코드 \"> 28 <\"(FreeMono 9pt, 6자 약 66 × 18)를 여유 있게 덮는다. 양옆 수정 키 아이콘(0~53, 187~240)과 겹치지 않는다",
+    "usage_area": {"x": 76, "y": 110, "width": 88, "height": 24},
+    "icon_offset": {"x": 36, "y": 18},
+    "_icons": "글꼴에 없는 키의 그림. usage는 HID 사용 코드이고, 숫자 패드 키는 같은 그림을 쓴다",
+    "icons": [
+      {"usage": "0x28", "image": "/keys/key_return.jpg"},
+      {"usage": "0x29", "image": "/keys/key_esc.jpg"},
+      {"usage": "0x2A", "image": "/keys/key_bs.jpg"},
+      {"usage": "0x2B", "image": "/keys/key_tab.jpg"},
+      {"usage": "0x2C", "image": "/keys/key_space.jpg"},
+      {"usage": "0x39", "image": "/keys/key_capslock.jpg"},
+      {"usage": "0x3A", "image": "/keys/key_f1.jpg"},
+      {"usage": "0x3B", "image": "/keys/key_f2.jpg"},
+      {"usage": "0x3C", "image": "/keys/key_f3.jpg"},
+      {"usage": "0x3D", "image": "/keys/key_f4.jpg"},
+      {"usage": "0x3E", "image": "/keys/key_f5.jpg"},
+      {"usage": "0x3F", "image": "/keys/key_f6.jpg"},
+      {"usage": "0x40", "image": "/keys/key_f7.jpg"},
+      {"usage": "0x41", "image": "/keys/key_f8.jpg"},
+      {"usage": "0x42", "image": "/keys/key_f9.jpg"},
+      {"usage": "0x43", "image": "/keys/key_f10.jpg"},
+      {"usage": "0x44", "image": "/keys/key_f11.jpg"},
+      {"usage": "0x45", "image": "/keys/key_f12.jpg"},
+      {"usage": "0x46", "image": "/keys/key_prtscr.jpg"},
+      {"usage": "0x47", "image": "/keys/key_scrlock.jpg"},
+      {"usage": "0x48", "image": "/keys/key_pausebreak.jpg"},
+      {"usage": "0x49", "image": "/keys/key_ins.jpg"},
+      {"usage": "0x4A", "image": "/keys/key_home.jpg"},
+      {"usage": "0x5F", "image": "/keys/key_home.jpg"},
+      {"usage": "0x4B", "image": "/keys/key_pageup.jpg"},
+      {"usage": "0x61", "image": "/keys/key_pageup.jpg"},
+      {"usage": "0x4C", "image": "/keys/key_delete.jpg"},
+      {"usage": "0x4D", "image": "/keys/key_end.jpg"},
+      {"usage": "0x59", "image": "/keys/key_end.jpg"},
+      {"usage": "0x4E", "image": "/keys/key_pagedown.jpg"},
+      {"usage": "0x5B", "image": "/keys/key_pagedown.jpg"},
+      {"usage": "0x4F", "image": "/keys/key_right.jpg"},
+      {"usage": "0x5E", "image": "/keys/key_right.jpg"},
+      {"usage": "0x50", "image": "/keys/key_left.jpg"},
+      {"usage": "0x5C", "image": "/keys/key_left.jpg"},
+      {"usage": "0x51", "image": "/keys/key_down.jpg"},
+      {"usage": "0x5A", "image": "/keys/key_down.jpg"},
+      {"usage": "0x52", "image": "/keys/key_up.jpg"},
+      {"usage": "0x60", "image": "/keys/key_up.jpg"},
+      {"usage": "0x53", "image": "/keys/key_numlock.jpg"}
+    ]
+  },
+  "keyboard_missing": {
+    "icon": {"x": 24, "y": 53, "image": "/usb_none.jpg"},
+    "text_x": 100,
+    "line1_y": 72,
+    "line2_y": 100
+  },
+  "update": {
+    "_lines": "업데이트 모드 화면의 줄. font는 TFT_eSPI 글꼴 번호다",
+    "title": {"x": 4, "y": 2, "font": 4},
+    "line1": {"x": 4, "y": 34, "font": 2},
+    "line2": {"x": 4, "y": 54, "font": 4},
+    "address": {"x": 4, "y": 84, "font": 4},
+    "status": {"x": 4, "y": 114, "font": 2}
+  }
+}

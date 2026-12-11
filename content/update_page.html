@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wired2Bluetooth 업데이트</title>
+<style>
+body { font-family: sans-serif; margin: 2em; max-width: 30em; }
+button { font-size: 1.1em; padding: 0.5em 1em; }
+#status { margin-top: 1em; }
+</style>
+</head>
+<body>
+<h1>펌웨어 업데이트</h1>
+<p>빌드한 <code>firmware.bin</code>을 고르고 올리세요. 다른 기기용 펌웨어는 받지 않습니다.</p>
+<form id="form">
+<input type="file" id="file" accept=".bin" required>
+<p><button type="submit">올리기</button></p>
+</form>
+<div id="status"></div>
+<h2>공유기 설정</h2>
+<p>저장하면 다음 업데이트 모드부터 이 공유기에 접속합니다. 접속하지 못하면 기기가 자체 Wi-Fi를 엽니다. 정보는 이 기기에만 저장됩니다.</p>
+<form id="wifi">
+<p><input type="text" id="ssid" placeholder="공유기 이름" maxlength="32" required></p>
+<p><input type="password" id="password" placeholder="비밀번호" maxlength="64"></p>
+<p><button type="submit">저장</button></p>
+</form>
+<div id="wifiStatus"></div>
+<script>
+document.getElementById("form").addEventListener("submit", function (event) {
+  event.preventDefault();
+  var file = document.getElementById("file").files[0];
+  var status = document.getElementById("status");
+  var data = new FormData();
+  data.append("firmware", file);
+  var request = new XMLHttpRequest();
+  request.upload.onprogress = function (e) {
+    if (e.lengthComputable) {
+      status.textContent = "올리는 중 " + Math.round(e.loaded * 100 / e.total) + "%";
+    }
+  };
+  request.onload = function () {
+    status.textContent = request.responseText;
+  };
+  request.onerror = function () {
+    status.textContent = "연결이 끊겼습니다. 기기 화면을 확인하세요.";
+  };
+  request.open("POST", "/update");
+  request.send(data);
+});
+document.getElementById("wifi").addEventListener("submit", function (event) {
+  event.preventDefault();
+  var body = new URLSearchParams();
+  body.append("ssid", document.getElementById("ssid").value);
+  body.append("password", document.getElementById("password").value);
+  var request = new XMLHttpRequest();
+  request.onload = function () {
+    document.getElementById("wifiStatus").textContent = request.responseText;
+  };
+  request.open("POST", "/wifi");
+  request.send(body);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+[
+  {"name": "음소거", "usb_key": "0x7F", "consumer_usage": "0x00E2"},
+  {"name": "볼륨 업", "usb_key": "0x80", "consumer_usage": "0x00E9"},
+  {"name": "볼륨 다운", "usb_key": "0x81", "consumer_usage": "0x00EA"}
+]

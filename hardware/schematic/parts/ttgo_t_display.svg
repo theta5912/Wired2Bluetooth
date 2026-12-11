@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1211.5 2474.4" width="1211.5" height="2474.4">
+<defs><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#1d3a5c"/><stop offset="1" stop-color="#0b1726"/></linearGradient></defs>
+<rect x="150" y="60" width="910" height="2375" rx="40" fill="#1b1b1b" stroke="#000" stroke-width="6"/>
+<circle cx="210" cy="350.9" r="40" fill="#c9a227"/><circle cx="210" cy="350.9" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="350.9" r="40" fill="#c9a227"/><circle cx="1000" cy="350.9" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="468.7" r="40" fill="#c9a227"/><circle cx="210" cy="468.7" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="468.7" r="40" fill="#c9a227"/><circle cx="1000" cy="468.7" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="586.5" r="40" fill="#c9a227"/><circle cx="210" cy="586.5" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="586.5" r="40" fill="#c9a227"/><circle cx="1000" cy="586.5" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="704.3" r="40" fill="#c9a227"/><circle cx="210" cy="704.3" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="704.3" r="40" fill="#c9a227"/><circle cx="1000" cy="704.3" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="822.1" r="40" fill="#c9a227"/><circle cx="210" cy="822.1" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="822.1" r="40" fill="#c9a227"/><circle cx="1000" cy="822.1" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="939.9" r="40" fill="#c9a227"/><circle cx="210" cy="939.9" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="939.9" r="40" fill="#c9a227"/><circle cx="1000" cy="939.9" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="1057.7" r="40" fill="#c9a227"/><circle cx="210" cy="1057.7" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="1057.7" r="40" fill="#c9a227"/><circle cx="1000" cy="1057.7" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="1175.5" r="40" fill="#c9a227"/><circle cx="210" cy="1175.5" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="1175.5" r="40" fill="#c9a227"/><circle cx="1000" cy="1175.5" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="1293.3" r="40" fill="#c9a227"/><circle cx="210" cy="1293.3" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="1293.3" r="40" fill="#c9a227"/><circle cx="1000" cy="1293.3" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="1411.1" r="40" fill="#c9a227"/><circle cx="210" cy="1411.1" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="1411.1" r="40" fill="#c9a227"/><circle cx="1000" cy="1411.1" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="1528.9" r="40" fill="#c9a227"/><circle cx="210" cy="1528.9" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="1528.9" r="40" fill="#c9a227"/><circle cx="1000" cy="1528.9" r="19" fill="#0a0a0a"/>
+<circle cx="210" cy="1646.7" r="40" fill="#c9a227"/><circle cx="210" cy="1646.7" r="19" fill="#0a0a0a"/>
+<circle cx="1000" cy="1646.7" r="40" fill="#c9a227"/><circle cx="1000" cy="1646.7" r="19" fill="#0a0a0a"/>
+<rect x="300" y="250" width="610" height="1440" rx="12" fill="#0d0d0d" stroke="#3a3a3a" stroke-width="6"/>
+<rect x="325" y="290" width="560" height="1330" fill="url(#glass)"/>
+<polygon points="325,290 620,290 325,900" fill="#ffffff" opacity="0.06"/>
+<rect x="400" y="1690" width="410" height="60" fill="#2a2a2a"/>
+<rect x="420" y="1860" width="120" height="120" rx="4" fill="#111"/>
+<rect x="575" y="1870" width="60" height="30" rx="4" fill="#d4c4a8"/>
+<rect x="575" y="1925" width="60" height="30" rx="4" fill="#d4c4a8"/>
+<rect x="670" y="1860" width="110" height="80" rx="4" fill="#111"/>
+<rect x="430" y="2020" width="50" height="90" rx="4" fill="#2a2a2a"/>
+<rect x="510" y="2030" width="60" height="30" rx="4" fill="#d4c4a8"/>
+<rect x="600" y="2010" width="170" height="110" rx="4" fill="#161616"/>
+<rect x="790" y="2040" width="40" height="60" rx="4" fill="#d4c4a8"/>
+<rect x="245" y="2154" width="150" height="150" rx="10" fill="#d8d8d8"/><circle cx="320" cy="2229" r="48" fill="#222"/>
+<rect x="815" y="2154" width="150" height="150" rx="10" fill="#d8d8d8"/><circle cx="890" cy="2229" r="48" fill="#222"/>
+<rect x="455" y="2300" width="300" height="160" rx="45" fill="#b9bec4" stroke="#7d838a" stroke-width="6"/>
+<rect x="490" y="2345" width="230" height="64" rx="30" fill="#2b2f33"/>
+</svg>

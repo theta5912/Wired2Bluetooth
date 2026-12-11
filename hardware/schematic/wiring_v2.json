@@ -1,0 +1,52 @@
+{
+  "_comment": "v2 배선도 데이터. v1에 키보드 전원 차단 조각(AO3401 + 2N3904)과 전원 스위치(GPIO37)를 더했다. render_wiring.py가 SVG로 그린다. 글자는 언어별 문서가 함께 쓰도록 부품·핀 이름(영어)만 둔다",
+  "title": "Wired2Bluetooth v2 wiring",
+  "subtitle": "v1 + keyboard power switch module (AO3401 + 2N3904) + power switch on GPIO37. Battery uses the TTGO JST connector.",
+  "left": {
+    "id": "ttgo", "name": "LILYGO TTGO T-Display (ESP32)",
+    "pins": ["3V3", "GND", "5V", "IO17", "IO21", "IO25", "IO26", "IO27", "IO32", "IO33", "IO37"],
+    "notes": ["5V pin = USB 5V or battery voltage", "IO37 has no internal pull-up"]
+  },
+  "right": [
+    {"id": "usb", "name": "USB Host Shield Mini (MAX3421E)",
+     "pins": ["3V3", "GND", "SS", "SCK", "MOSI", "MISO", "INT", "RST", "5V (VBUS)"],
+     "notes": ["Cut the VBUS-3.3V trace before feeding 5V to VBUS"]},
+    {"id": "pwr", "name": "Keyboard power module",
+     "pins": ["VIN (5V)", "CTRL", "GND", "VOUT"],
+     "notes": ["VIN - AO3401 S, VOUT - AO3401 D", "AO3401 G - 100k - S", "AO3401 G - 2N3904 C", "CTRL - 10k - 2N3904 B, B - 100k - GND", "2N3904 E - GND"]},
+    {"id": "boost", "name": "DC-DC boost (0.9-5V in, 5V out)",
+     "pins": ["VIN", "GND", "VOUT"],
+     "notes": []},
+    {"id": "rpu", "name": "Pull-up resistor 100k",
+     "pins": ["A", "B"],
+     "notes": []},
+    {"id": "sw", "name": "Power switch (KCD11, ON = closed)",
+     "pins": ["1", "2"],
+     "notes": []}
+  ],
+  "wires": [
+    {"from": "ttgo.3V3", "to": "usb.3V3", "net": "3V3"},
+    {"from": "ttgo.GND", "to": "usb.GND", "net": "GND"},
+    {"from": "ttgo.IO33", "to": "usb.SS", "net": "SS"},
+    {"from": "ttgo.IO25", "to": "usb.SCK", "net": "SCK"},
+    {"from": "ttgo.IO26", "to": "usb.MOSI", "net": "MOSI"},
+    {"from": "ttgo.IO27", "to": "usb.MISO", "net": "MISO"},
+    {"from": "ttgo.IO17", "to": "usb.INT", "net": "INT"},
+    {"from": "ttgo.IO32", "to": "usb.RST", "net": "RST"},
+    {"from": "ttgo.5V", "to": "pwr.VIN (5V)", "net": "5V"},
+    {"from": "ttgo.IO21", "to": "pwr.CTRL", "net": "CTRL"},
+    {"from": "ttgo.GND", "to": "pwr.GND", "net": "GND"},
+    {"from": "pwr.VOUT", "to": "boost.VIN", "net": "5V"},
+    {"from": "ttgo.GND", "to": "boost.GND", "net": "GND"},
+    {"from": "boost.VOUT", "to": "usb.5V (VBUS)", "net": "VBUS"},
+    {"from": "ttgo.3V3", "to": "rpu.A", "net": "3V3"},
+    {"from": "ttgo.IO37", "to": "rpu.B", "net": "SW"},
+    {"from": "ttgo.IO37", "to": "sw.1", "net": "SW"},
+    {"from": "ttgo.GND", "to": "sw.2", "net": "GND"}
+  ],
+  "nets": {
+    "3V3": "#d0342c", "5V": "#b0001e", "VBUS": "#e8890c", "GND": "#222222",
+    "SS": "#2e9e44", "SCK": "#7b4fc9", "MOSI": "#1f6fd1", "MISO": "#c49a00",
+    "INT": "#777777", "RST": "#8a4b2a", "CTRL": "#0f8fa8", "SW": "#d63384"
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" data-size="64">
+  <!-- 키보드 미연결 아이콘. 검은 바탕에 흰 USB 기호와 빨간 사선. tools/make_icons.sh로 data/usb_none.jpg를 만든다 -->
+  <rect width="100" height="100" fill="#000"/>
+  <g transform="translate(10,6) scale(0.8)" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="50" y1="82" x2="50" y2="24"/>
+    <polygon points="50,8 40,26 60,26" fill="#fff" stroke="none"/>
+    <path d="M50 64 L31 52 L31 42"/>
+    <circle cx="31" cy="36" r="7" fill="#fff" stroke="none"/>
+    <path d="M50 56 L69 46 L69 38"/>
+    <rect x="61" y="25" width="16" height="13" fill="#fff" stroke="none"/>
+    <circle cx="50" cy="85" r="9" fill="#fff" stroke="none"/>
+  </g>
+  <line x1="18" y1="14" x2="84" y2="88" stroke="#e01b1b" stroke-width="9" stroke-linecap="round"/>
+</svg>

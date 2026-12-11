@@ -1,0 +1,9 @@
+# 운영체제와 편집기
+.DS_Store
+.vscode/
+
+# 빌드 산출물
+.pio/
+src/generated_strings.h
+src/generated_screen.h
+src/generated_battery.h

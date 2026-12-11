@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="80" viewBox="0 0 260 80" data-size="52x16">
+  <!-- 공개본 전용 오른쪽 WIN 키(윈도우 로고 대신 맥 ⌘ 기호, 직접 그림). 흰 바탕에 검은 글자와 기호, 기호가 오른쪽 -->
+  <rect width="260" height="80" fill="#000"/>
+  <rect width="260" height="80" rx="20" fill="#fff"/>
+  <text x="95" y="62" font-family="NanumGothic, Apple SD Gothic Neo, Helvetica" font-weight="bold" font-size="60" text-anchor="middle" fill="#000">WIN</text>
+  <g fill="none" stroke="#000" stroke-width="6" stroke-linecap="round">
+  <line x1="203" y1="23" x2="203" y2="57"/>
+  <line x1="195" y1="31" x2="229" y2="31"/>
+  <line x1="221" y1="23" x2="221" y2="57"/>
+  <line x1="195" y1="49" x2="229" y2="49"/>
+  <circle cx="195" cy="23" r="8"/>
+  <circle cx="195" cy="57" r="8"/>
+  <circle cx="229" cy="23" r="8"/>
+  <circle cx="229" cy="57" r="8"/>
+  </g>
+</svg>

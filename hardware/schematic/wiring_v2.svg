@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1074" height="1170.0" viewBox="0 0 1074 1170.0" font-family="Helvetica, Arial, sans-serif">
+<rect width="1074" height="1170.0" fill="#fff"/>
+<text x="30" y="52" font-size="22" font-weight="bold">Wired2Bluetooth v2 wiring</text>
+<text x="30" y="76" font-size="14" fill="#444">v1 + keyboard power switch module (AO3401 + 2N3904) + power switch on GPIO37. Battery uses the TTGO JST connector.</text>
+<polyline points="350,137.0 420,137.0 420,150.0 724,150.0" fill="none" stroke="#d0342c" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="420" cy="137.0" r="2.6" fill="#d0342c"/>
+<polyline points="350,137.0 433,137.0 433,895.0 724,895.0" fill="none" stroke="#d0342c" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="433" cy="137.0" r="2.6" fill="#d0342c"/>
+<polyline points="350,163.0 446,163.0 446,176.0 724,176.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="446" cy="163.0" r="2.6" fill="#222222"/>
+<polyline points="350,163.0 459,163.0 459,540.0 724,540.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="459" cy="163.0" r="2.6" fill="#222222"/>
+<polyline points="350,163.0 472,163.0 472,773.0 724,773.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="472" cy="163.0" r="2.6" fill="#222222"/>
+<polyline points="350,163.0 485,163.0 485,1043.0 724,1043.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="485" cy="163.0" r="2.6" fill="#222222"/>
+<polyline points="350,189.0 498,189.0 498,488.0 724,488.0" fill="none" stroke="#b0001e" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="498" cy="189.0" r="2.6" fill="#b0001e"/>
+<polyline points="350,371.0 511,371.0 511,202.0 724,202.0" fill="none" stroke="#2e9e44" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="511" cy="371.0" r="2.6" fill="#2e9e44"/>
+<polyline points="350,215.0 524,215.0 524,306.0 724,306.0" fill="none" stroke="#777777" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="524" cy="215.0" r="2.6" fill="#777777"/>
+<polyline points="350,267.0 537,267.0 537,228.0 724,228.0" fill="none" stroke="#7b4fc9" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="537" cy="267.0" r="2.6" fill="#7b4fc9"/>
+<polyline points="350,241.0 550,241.0 550,514.0 724,514.0" fill="none" stroke="#0f8fa8" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="550" cy="241.0" r="2.6" fill="#0f8fa8"/>
+<polyline points="350,293.0 563,293.0 563,254.0 724,254.0" fill="none" stroke="#1f6fd1" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="563" cy="293.0" r="2.6" fill="#1f6fd1"/>
+<polyline points="350,319.0 576,319.0 576,280.0 724,280.0" fill="none" stroke="#c49a00" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="576" cy="319.0" r="2.6" fill="#c49a00"/>
+<polyline points="350,345.0 589,345.0 589,332.0 724,332.0" fill="none" stroke="#8a4b2a" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="589" cy="345.0" r="2.6" fill="#8a4b2a"/>
+<polyline points="724,799.0 602,799.0 602,358.0 724,358.0" fill="none" stroke="#e8890c" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="602" cy="799.0" r="2.6" fill="#e8890c"/>
+<polyline points="350,397.0 615,397.0 615,921.0 724,921.0" fill="none" stroke="#d63384" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="615" cy="397.0" r="2.6" fill="#d63384"/>
+<polyline points="350,397.0 628,397.0 628,1017.0 724,1017.0" fill="none" stroke="#d63384" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="628" cy="397.0" r="2.6" fill="#d63384"/>
+<polyline points="724,566.0 641,566.0 641,747.0 724,747.0" fill="none" stroke="#b0001e" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="641" cy="566.0" r="2.6" fill="#b0001e"/>
+<rect x="30" y="94" width="320" height="362" rx="8" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<rect x="30" y="94" width="320" height="30" rx="8" fill="#e9eef5" stroke="#333" stroke-width="1.5"/>
+<text x="190.0" y="114" text-anchor="middle" font-size="14" font-weight="bold">LILYGO TTGO T-Display (ESP32)</text>
+<text x="336" y="142.0" text-anchor="end" font-size="14">3V3</text>
+<circle cx="350" cy="137.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="168.0" text-anchor="end" font-size="14">GND</text>
+<circle cx="350" cy="163.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="194.0" text-anchor="end" font-size="14">5V</text>
+<circle cx="350" cy="189.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="220.0" text-anchor="end" font-size="14">IO17</text>
+<circle cx="350" cy="215.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="246.0" text-anchor="end" font-size="14">IO21</text>
+<circle cx="350" cy="241.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="272.0" text-anchor="end" font-size="14">IO25</text>
+<circle cx="350" cy="267.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="298.0" text-anchor="end" font-size="14">IO26</text>
+<circle cx="350" cy="293.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="324.0" text-anchor="end" font-size="14">IO27</text>
+<circle cx="350" cy="319.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="350.0" text-anchor="end" font-size="14">IO32</text>
+<circle cx="350" cy="345.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="376.0" text-anchor="end" font-size="14">IO33</text>
+<circle cx="350" cy="371.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="402.0" text-anchor="end" font-size="14">IO37</text>
+<circle cx="350" cy="397.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="42" y="422" font-size="12" fill="#555">5V pin = USB 5V or battery voltage</text>
+<text x="42" y="439" font-size="12" fill="#555">IO37 has no internal pull-up</text>
+<rect x="724" y="107.0" width="320" height="310" rx="8" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<rect x="724" y="107.0" width="320" height="30" rx="8" fill="#e9eef5" stroke="#333" stroke-width="1.5"/>
+<text x="884.0" y="127.0" text-anchor="middle" font-size="14" font-weight="bold">USB Host Shield Mini (MAX3421E)</text>
+<text x="738" y="155.0" font-size="14">3V3</text>
+<circle cx="724" cy="150.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="181.0" font-size="14">GND</text>
+<circle cx="724" cy="176.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="207.0" font-size="14">SS</text>
+<circle cx="724" cy="202.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="233.0" font-size="14">SCK</text>
+<circle cx="724" cy="228.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="259.0" font-size="14">MOSI</text>
+<circle cx="724" cy="254.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="285.0" font-size="14">MISO</text>
+<circle cx="724" cy="280.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="311.0" font-size="14">INT</text>
+<circle cx="724" cy="306.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="337.0" font-size="14">RST</text>
+<circle cx="724" cy="332.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="363.0" font-size="14">5V (VBUS)</text>
+<circle cx="724" cy="358.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="736" y="383.0" font-size="12" fill="#555">Cut the VBUS-3.3V trace before feeding 5V to</text>
+<text x="736" y="400.0" font-size="12" fill="#555">VBUS</text>
+<rect x="724" y="445.0" width="320" height="231" rx="8" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<rect x="724" y="445.0" width="320" height="30" rx="8" fill="#e9eef5" stroke="#333" stroke-width="1.5"/>
+<text x="884.0" y="465.0" text-anchor="middle" font-size="14" font-weight="bold">Keyboard power module</text>
+<text x="738" y="493.0" font-size="14">VIN (5V)</text>
+<circle cx="724" cy="488.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="519.0" font-size="14">CTRL</text>
+<circle cx="724" cy="514.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="545.0" font-size="14">GND</text>
+<circle cx="724" cy="540.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="571.0" font-size="14">VOUT</text>
+<circle cx="724" cy="566.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="736" y="591.0" font-size="12" fill="#555">VIN - AO3401 S, VOUT - AO3401 D</text>
+<text x="736" y="608.0" font-size="12" fill="#555">AO3401 G - 100k - S</text>
+<text x="736" y="625.0" font-size="12" fill="#555">AO3401 G - 2N3904 C</text>
+<text x="736" y="642.0" font-size="12" fill="#555">CTRL - 10k - 2N3904 B, B - 100k - GND</text>
+<text x="736" y="659.0" font-size="12" fill="#555">2N3904 E - GND</text>
+<rect x="724" y="704.0" width="320" height="120" rx="8" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<rect x="724" y="704.0" width="320" height="30" rx="8" fill="#e9eef5" stroke="#333" stroke-width="1.5"/>
+<text x="884.0" y="724.0" text-anchor="middle" font-size="14" font-weight="bold">DC-DC boost (0.9-5V in, 5V out)</text>
+<text x="738" y="752.0" font-size="14">VIN</text>
+<circle cx="724" cy="747.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="778.0" font-size="14">GND</text>
+<circle cx="724" cy="773.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="804.0" font-size="14">VOUT</text>
+<circle cx="724" cy="799.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="724" y="852.0" width="320" height="94" rx="8" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<rect x="724" y="852.0" width="320" height="30" rx="8" fill="#e9eef5" stroke="#333" stroke-width="1.5"/>
+<text x="884.0" y="872.0" text-anchor="middle" font-size="14" font-weight="bold">Pull-up resistor 100k</text>
+<text x="738" y="900.0" font-size="14">A</text>
+<circle cx="724" cy="895.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="926.0" font-size="14">B</text>
+<circle cx="724" cy="921.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="724" y="974.0" width="320" height="94" rx="8" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<rect x="724" y="974.0" width="320" height="30" rx="8" fill="#e9eef5" stroke="#333" stroke-width="1.5"/>
+<text x="884.0" y="994.0" text-anchor="middle" font-size="14" font-weight="bold">Power switch (KCD11, ON = closed)</text>
+<text x="738" y="1022.0" font-size="14">1</text>
+<circle cx="724" cy="1017.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="738" y="1048.0" font-size="14">2</text>
+<circle cx="724" cy="1043.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<line x1="30" y1="1108.0" x2="56" y2="1108.0" stroke="#d0342c" stroke-width="3"/>
+<text x="62" y="1113.0" font-size="13">3V3</text>
+<line x1="117" y1="1108.0" x2="143" y2="1108.0" stroke="#b0001e" stroke-width="3"/>
+<text x="149" y="1113.0" font-size="13">5V</text>
+<line x1="195" y1="1108.0" x2="221" y2="1108.0" stroke="#e8890c" stroke-width="3"/>
+<text x="227" y="1113.0" font-size="13">VBUS</text>
+<line x1="291" y1="1108.0" x2="317" y2="1108.0" stroke="#222222" stroke-width="3"/>
+<text x="323" y="1113.0" font-size="13">GND</text>
+<line x1="378" y1="1108.0" x2="404" y2="1108.0" stroke="#2e9e44" stroke-width="3"/>
+<text x="410" y="1113.0" font-size="13">SS</text>
+<line x1="456" y1="1108.0" x2="482" y2="1108.0" stroke="#7b4fc9" stroke-width="3"/>
+<text x="488" y="1113.0" font-size="13">SCK</text>
+<line x1="543" y1="1108.0" x2="569" y2="1108.0" stroke="#1f6fd1" stroke-width="3"/>
+<text x="575" y="1113.0" font-size="13">MOSI</text>
+<line x1="639" y1="1108.0" x2="665" y2="1108.0" stroke="#c49a00" stroke-width="3"/>
+<text x="671" y="1113.0" font-size="13">MISO</text>
+<line x1="735" y1="1108.0" x2="761" y2="1108.0" stroke="#777777" stroke-width="3"/>
+<text x="767" y="1113.0" font-size="13">INT</text>
+<line x1="822" y1="1108.0" x2="848" y2="1108.0" stroke="#8a4b2a" stroke-width="3"/>
+<text x="854" y="1113.0" font-size="13">RST</text>
+<line x1="909" y1="1108.0" x2="935" y2="1108.0" stroke="#0f8fa8" stroke-width="3"/>
+<text x="941" y="1113.0" font-size="13">CTRL</text>
+<line x1="30" y1="1134.0" x2="56" y2="1134.0" stroke="#d63384" stroke-width="3"/>
+<text x="62" y="1139.0" font-size="13">SW</text>
+</svg>

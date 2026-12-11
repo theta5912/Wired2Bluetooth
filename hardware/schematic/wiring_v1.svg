@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="983" height="641.0" viewBox="0 0 983 641.0" font-family="Helvetica, Arial, sans-serif">
+<rect width="983" height="641.0" fill="#fff"/>
+<text x="30" y="52" font-size="22" font-weight="bold">Wired2Bluetooth v1 wiring</text>
+<text x="30" y="76" font-size="14" fill="#444">TTGO T-Display + USB Host Shield Mini (MAX3421E) + DC-DC boost. Battery uses the TTGO JST connector.</text>
+<polyline points="350,137.0 420,137.0 420,150.0 633,150.0" fill="none" stroke="#d0342c" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="420" cy="137.0" r="2.6" fill="#d0342c"/>
+<polyline points="350,163.0 433,163.0 433,176.0 633,176.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="433" cy="163.0" r="2.6" fill="#222222"/>
+<polyline points="350,163.0 446,163.0 446,514.0 633,514.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="446" cy="163.0" r="2.6" fill="#222222"/>
+<polyline points="350,189.0 459,189.0 459,488.0 633,488.0" fill="none" stroke="#b0001e" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="459" cy="189.0" r="2.6" fill="#b0001e"/>
+<polyline points="350,345.0 472,345.0 472,202.0 633,202.0" fill="none" stroke="#2e9e44" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="472" cy="345.0" r="2.6" fill="#2e9e44"/>
+<polyline points="350,215.0 485,215.0 485,306.0 633,306.0" fill="none" stroke="#777777" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="485" cy="215.0" r="2.6" fill="#777777"/>
+<polyline points="350,241.0 498,241.0 498,228.0 633,228.0" fill="none" stroke="#7b4fc9" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="498" cy="241.0" r="2.6" fill="#7b4fc9"/>
+<polyline points="350,267.0 511,267.0 511,254.0 633,254.0" fill="none" stroke="#1f6fd1" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="511" cy="267.0" r="2.6" fill="#1f6fd1"/>
+<polyline points="350,293.0 524,293.0 524,280.0 633,280.0" fill="none" stroke="#c49a00" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="524" cy="293.0" r="2.6" fill="#c49a00"/>
+<polyline points="350,319.0 537,319.0 537,332.0 633,332.0" fill="none" stroke="#8a4b2a" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="537" cy="319.0" r="2.6" fill="#8a4b2a"/>
+<polyline points="633,540.0 550,540.0 550,358.0 633,358.0" fill="none" stroke="#e8890c" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="550" cy="540.0" r="2.6" fill="#e8890c"/>
+<rect x="30" y="94" width="320" height="293" rx="8" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<rect x="30" y="94" width="320" height="30" rx="8" fill="#e9eef5" stroke="#333" stroke-width="1.5"/>
+<text x="190.0" y="114" text-anchor="middle" font-size="14" font-weight="bold">LILYGO TTGO T-Display (ESP32)</text>
+<text x="336" y="142.0" text-anchor="end" font-size="14">3V3</text>
+<circle cx="350" cy="137.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="168.0" text-anchor="end" font-size="14">GND</text>
+<circle cx="350" cy="163.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="194.0" text-anchor="end" font-size="14">5V</text>
+<circle cx="350" cy="189.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="220.0" text-anchor="end" font-size="14">IO17</text>
+<circle cx="350" cy="215.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="246.0" text-anchor="end" font-size="14">IO25</text>
+<circle cx="350" cy="241.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="272.0" text-anchor="end" font-size="14">IO26</text>
+<circle cx="350" cy="267.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="298.0" text-anchor="end" font-size="14">IO27</text>
+<circle cx="350" cy="293.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="324.0" text-anchor="end" font-size="14">IO32</text>
+<circle cx="350" cy="319.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="336" y="350.0" text-anchor="end" font-size="14">IO33</text>
+<circle cx="350" cy="345.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="42" y="370" font-size="12" fill="#555">5V pin = USB 5V or battery voltage</text>
+<rect x="633" y="107.0" width="320" height="310" rx="8" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<rect x="633" y="107.0" width="320" height="30" rx="8" fill="#e9eef5" stroke="#333" stroke-width="1.5"/>
+<text x="793.0" y="127.0" text-anchor="middle" font-size="14" font-weight="bold">USB Host Shield Mini (MAX3421E)</text>
+<text x="647" y="155.0" font-size="14">3V3</text>
+<circle cx="633" cy="150.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="181.0" font-size="14">GND</text>
+<circle cx="633" cy="176.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="207.0" font-size="14">SS</text>
+<circle cx="633" cy="202.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="233.0" font-size="14">SCK</text>
+<circle cx="633" cy="228.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="259.0" font-size="14">MOSI</text>
+<circle cx="633" cy="254.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="285.0" font-size="14">MISO</text>
+<circle cx="633" cy="280.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="311.0" font-size="14">INT</text>
+<circle cx="633" cy="306.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="337.0" font-size="14">RST</text>
+<circle cx="633" cy="332.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="363.0" font-size="14">5V (VBUS)</text>
+<circle cx="633" cy="358.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="645" y="383.0" font-size="12" fill="#555">Cut the VBUS-3.3V trace before feeding 5V to</text>
+<text x="645" y="400.0" font-size="12" fill="#555">VBUS</text>
+<rect x="633" y="445.0" width="320" height="120" rx="8" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<rect x="633" y="445.0" width="320" height="30" rx="8" fill="#e9eef5" stroke="#333" stroke-width="1.5"/>
+<text x="793.0" y="465.0" text-anchor="middle" font-size="14" font-weight="bold">DC-DC boost (0.9-5V in, 5V out)</text>
+<text x="647" y="493.0" font-size="14">VIN</text>
+<circle cx="633" cy="488.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="519.0" font-size="14">GND</text>
+<circle cx="633" cy="514.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="647" y="545.0" font-size="14">VOUT</text>
+<circle cx="633" cy="540.0" r="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<line x1="30" y1="605.0" x2="56" y2="605.0" stroke="#d0342c" stroke-width="3"/>
+<text x="62" y="610.0" font-size="13">3V3</text>
+<line x1="117" y1="605.0" x2="143" y2="605.0" stroke="#b0001e" stroke-width="3"/>
+<text x="149" y="610.0" font-size="13">5V</text>
+<line x1="195" y1="605.0" x2="221" y2="605.0" stroke="#e8890c" stroke-width="3"/>
+<text x="227" y="610.0" font-size="13">VBUS</text>
+<line x1="291" y1="605.0" x2="317" y2="605.0" stroke="#222222" stroke-width="3"/>
+<text x="323" y="610.0" font-size="13">GND</text>
+<line x1="378" y1="605.0" x2="404" y2="605.0" stroke="#2e9e44" stroke-width="3"/>
+<text x="410" y="610.0" font-size="13">SS</text>
+<line x1="456" y1="605.0" x2="482" y2="605.0" stroke="#7b4fc9" stroke-width="3"/>
+<text x="488" y="610.0" font-size="13">SCK</text>
+<line x1="543" y1="605.0" x2="569" y2="605.0" stroke="#1f6fd1" stroke-width="3"/>
+<text x="575" y="610.0" font-size="13">MOSI</text>
+<line x1="639" y1="605.0" x2="665" y2="605.0" stroke="#c49a00" stroke-width="3"/>
+<text x="671" y="610.0" font-size="13">MISO</text>
+<line x1="735" y1="605.0" x2="761" y2="605.0" stroke="#777777" stroke-width="3"/>
+<text x="767" y="610.0" font-size="13">INT</text>
+<line x1="822" y1="605.0" x2="848" y2="605.0" stroke="#8a4b2a" stroke-width="3"/>
+<text x="854" y="610.0" font-size="13">RST</text>
+</svg>

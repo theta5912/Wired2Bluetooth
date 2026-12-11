@@ -1,0 +1,36 @@
+{
+  "_comment": "v1 배선도 데이터. render_wiring.py가 SVG로 그린다. 글자는 언어별 문서가 함께 쓰도록 부품·핀 이름(영어)만 둔다",
+  "title": "Wired2Bluetooth v1 wiring",
+  "subtitle": "TTGO T-Display + USB Host Shield Mini (MAX3421E) + DC-DC boost. Battery uses the TTGO JST connector.",
+  "left": {
+    "id": "ttgo", "name": "LILYGO TTGO T-Display (ESP32)",
+    "pins": ["3V3", "GND", "5V", "IO17", "IO25", "IO26", "IO27", "IO32", "IO33"],
+    "notes": ["5V pin = USB 5V or battery voltage"]
+  },
+  "right": [
+    {"id": "usb", "name": "USB Host Shield Mini (MAX3421E)",
+     "pins": ["3V3", "GND", "SS", "SCK", "MOSI", "MISO", "INT", "RST", "5V (VBUS)"],
+     "notes": ["Cut the VBUS-3.3V trace before feeding 5V to VBUS"]},
+    {"id": "boost", "name": "DC-DC boost (0.9-5V in, 5V out)",
+     "pins": ["VIN", "GND", "VOUT"],
+     "notes": []}
+  ],
+  "wires": [
+    {"from": "ttgo.3V3", "to": "usb.3V3", "net": "3V3"},
+    {"from": "ttgo.GND", "to": "usb.GND", "net": "GND"},
+    {"from": "ttgo.IO33", "to": "usb.SS", "net": "SS"},
+    {"from": "ttgo.IO25", "to": "usb.SCK", "net": "SCK"},
+    {"from": "ttgo.IO26", "to": "usb.MOSI", "net": "MOSI"},
+    {"from": "ttgo.IO27", "to": "usb.MISO", "net": "MISO"},
+    {"from": "ttgo.IO17", "to": "usb.INT", "net": "INT"},
+    {"from": "ttgo.IO32", "to": "usb.RST", "net": "RST"},
+    {"from": "ttgo.5V", "to": "boost.VIN", "net": "5V"},
+    {"from": "ttgo.GND", "to": "boost.GND", "net": "GND"},
+    {"from": "boost.VOUT", "to": "usb.5V (VBUS)", "net": "VBUS"}
+  ],
+  "nets": {
+    "3V3": "#d0342c", "5V": "#b0001e", "VBUS": "#e8890c", "GND": "#222222",
+    "SS": "#2e9e44", "SCK": "#7b4fc9", "MOSI": "#1f6fd1", "MISO": "#c49a00",
+    "INT": "#777777", "RST": "#8a4b2a", "CTRL": "#0f8fa8", "SW": "#d63384"
+  }
+}
