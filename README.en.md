@@ -54,7 +54,7 @@ Pin connections only:
 | `src/` | Firmware (PlatformIO, Arduino-ESP32) |
 | `content/` | Screen text, screen layout, icon sources, update web page |
 | `data/` | Screen images (uploaded to the device's SPIFFS) |
-| `lib/USB_Host_Shield_2.0/` | Modified USB host library (changes: `lib/PATCHES.md`) |
+| `lib/USB_Host_Shield_2.0/` | Modified USB host library (changes: `lib/PATCHES.en.md`) |
 | `test/native/` | Unit tests that run on a PC |
 | `tools/` | Build, icon and device log tools |
 | `hardware/case/` | Case OpenSCAD sources and STL files |

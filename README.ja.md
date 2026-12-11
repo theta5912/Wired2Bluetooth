@@ -54,7 +54,7 @@
 | `src/` | ファームウェア(PlatformIO、Arduino-ESP32) |
 | `content/` | 画面の文言、画面レイアウト、アイコンの元データ、更新用 Web ページ |
 | `data/` | 画面用の画像(デバイスの SPIFFS に書き込む) |
-| `lib/USB_Host_Shield_2.0/` | 修正して同梱した USB ホストライブラリ(変更内容: `lib/PATCHES.md`) |
+| `lib/USB_Host_Shield_2.0/` | 修正して同梱した USB ホストライブラリ(変更内容: `lib/PATCHES.ja.md`) |
 | `test/native/` | PC で実行する単体テスト |
 | `tools/` | ビルド・アイコン・デバイスログ用のツール |
 | `hardware/case/` | ケースの OpenSCAD ソースと STL |

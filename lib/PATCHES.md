@@ -1,5 +1,7 @@
 # 벤더링한 라이브러리의 수정 내역
 
+한국어 | [English](PATCHES.en.md) | [日本語](PATCHES.ja.md)
+
 원본과 비교해 확인한 내역이다. 줄 끝 공백과 줄바꿈 차이는 제외했다.
 
 ## USB_Host_Shield_2.0
