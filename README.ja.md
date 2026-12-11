@@ -13,9 +13,9 @@
 
 ## デモ動画
 
-[![Wired2Bluetooth v2 デモ動画](https://img.youtube.com/vi/9bIrRS2Vypw/maxresdefault.jpg)](https://www.youtube.com/watch?v=9bIrRS2Vypw)
+[![Wired2Bluetooth v2 デモ動画](docs/images/demo_v2.gif)](https://www.youtube.com/watch?v=9bIrRS2Vypw)
 
-画像をクリックすると YouTube で再生されます。部品、組み立てた様子、キーボードに取り付けて使う様子を収めています。
+キーボードをつないで接続し、入力する場面です。画像をクリックすると YouTube で全編(約 5 分)を見られます。部品、組み立てた様子、キーボードに取り付けて使う様子を収めています。
 
 ## 2 つのバージョン
 

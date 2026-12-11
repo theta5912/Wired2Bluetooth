@@ -13,9 +13,9 @@
 
 ## 시연 영상
 
-[![Wired2Bluetooth v2 시연 영상](https://img.youtube.com/vi/9bIrRS2Vypw/maxresdefault.jpg)](https://www.youtube.com/watch?v=9bIrRS2Vypw)
+[![Wired2Bluetooth v2 시연 영상](docs/images/demo_v2.gif)](https://www.youtube.com/watch?v=9bIrRS2Vypw)
 
-그림을 누르면 YouTube에서 재생됩니다. 부품, 조립한 모습, 키보드에 달아 쓰는 모습을 담았습니다.
+키보드를 꽂아 연결하고 입력하는 장면입니다. 그림을 누르면 YouTube에서 전체 영상(약 5분)을 볼 수 있습니다. 부품, 조립한 모습, 키보드에 달아 쓰는 모습을 담았습니다.
 
 ## 두 가지 버전
 

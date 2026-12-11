@@ -13,9 +13,9 @@ A small adapter that turns a wired USB keyboard into a Bluetooth (BLE) keyboard.
 
 ## Demo video
 
-[![Wired2Bluetooth v2 demo video](https://img.youtube.com/vi/9bIrRS2Vypw/maxresdefault.jpg)](https://www.youtube.com/watch?v=9bIrRS2Vypw)
+[![Wired2Bluetooth v2 demo video](docs/images/demo_v2.gif)](https://www.youtube.com/watch?v=9bIrRS2Vypw)
 
-Click the image to play it on YouTube. It shows the parts, the assembled adapter and the adapter mounted on a keyboard.
+Plugging in a keyboard, connecting and typing. Click the image to watch the full video (about 5 minutes) on YouTube. It shows the parts, the assembled adapter and the adapter mounted on a keyboard.
 
 ## Two versions
 
